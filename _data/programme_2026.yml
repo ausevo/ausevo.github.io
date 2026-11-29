@@ -200,7 +200,7 @@ days:
       - kind: talk
         start: "12:00"
         speaker: Taia Artemov
-        title: Developing AI assisted methods for monitoring insect biodiversity
+        title: Developing AI-assisted methods for describing, quantifying, and monitoring insect biodiversity
         end: "12:15"
         id: 20261202-r3-1200
   - type: break
@@ -227,36 +227,29 @@ days:
         id: 20261202-r1-1315
       - kind: talk
         start: "13:30"
-        speaker: Felix James
-        title: 'Rare but promising: Resistance to myrtle rust and genetic diversity in a declining paperbark support assisted evolution'
+        speaker: Hafiza Sehrish Kiani
+        title: 'Eco-Evolutionary Dynamics of the Duckweed Microbiome: Towards a Self-Sustaining Ecosystem'
         student: true
         end: "13:45"
         id: 20261202-r1-1330
       - kind: talk
         start: "13:45"
-        speaker: Hafiza Sehrish Kiani
-        title: 'Eco-Evolutionary Dynamics of the Duckweed Microbiome: Towards a Self-Sustaining Ecosystem'
-        student: true
+        speaker: Katarina Stuart
+        title: 'Concordant landscape patterns of population demography and genetic diversity: links to fitness across restoration-relevant species'
         end: "14:00"
         id: 20261202-r1-1345
       - kind: talk
         start: "14:00"
-        speaker: Katarina Stuart
-        title: 'Concordant landscape patterns of population demography and genetic diversity: links to fitness across restoration-relevant species'
+        speaker: Renee Firman
+        title: Genomic signatures of Pleistocene climatic fluctuation in Australian pebble mound mice
         end: "14:15"
         id: 20261202-r1-1400
       - kind: talk
         start: "14:15"
-        speaker: Renee Firman
-        title: Genomic signatures of Pleistocene climatic fluctuation in Australian pebble mound mice
-        end: "14:30"
-        id: 20261202-r1-1415
-      - kind: talk
-        start: "14:30"
         speaker: Christopher Friesen
         title: 'Stuck in the middle: phenotypes, genome and geography in the painted dragon (<em>Ctenophorus pictus</em>)'
-        end: "14:45"
-        id: 20261202-r1-1430
+        end: "14:30"
+        id: 20261202-r1-1415
     - room: Morelia (R104)
       rid: r2
       topic: Phylogenetics and macro-evolution
@@ -385,7 +378,7 @@ days:
       - kind: talk
         start: "15:45"
         speaker: Grace Day
-        title: 'Characterisation of Major Histocompatibility Complex Class I and Class II inBurrunan Dolphins (<em>Tursiops australis</em>): Evidence for Genetic Erosion and Putative Novelty'
+        title: Understanding Disease Resilience in a Critically Endangered Dolphin Species
         student: true
         end: "16:00"
         id: 20261202-r1-1545
@@ -1057,6 +1050,13 @@ days:
         student: true
         end: "12:05"
         id: 20261204-r2-1150
+      - kind: talk
+        start: "12:05"
+        speaker: Felix James
+        title: 'Rare but promising: Resistance to myrtle rust and genetic diversity in a declining paperbark support assisted evolution'
+        student: true
+        end: "12:20"
+        id: 20261204-r2-1205
     - room: Amenia (R102)
       rid: r3
       topic: Genomics and adaptation
