@@ -384,9 +384,14 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / "programme.html"
         src.write_text(page, encoding="utf-8")
+        # Print to a fresh file first, so an old PDF can't pass for a new one.
+        fresh = Path(tmp) / "programme.pdf"
         cmd = [find_browser(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-               f"--user-data-dir={Path(tmp) / 'profile'}", f"--print-to-pdf={OUT}", src.as_uri()]
+               f"--user-data-dir={Path(tmp) / 'profile'}", f"--print-to-pdf={fresh}", src.as_uri()]
         subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if not fresh.exists() or not fresh.stat().st_size:
+            sys.exit("The browser exited without writing the PDF.")
+        shutil.move(fresh, OUT)
     print(f"Wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)")
     print(f"Set  pdf: \"/docs/{YEAR}/{OUT.name}\"  in scripts/programme_overrides.yml, then re-run programme_from_xlsx.py.")
 
