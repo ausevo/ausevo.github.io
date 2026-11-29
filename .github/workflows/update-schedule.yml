@@ -18,9 +18,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Chromium
-        run: sudo apt-get install -y chromium-browser
-
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
@@ -36,10 +33,10 @@ jobs:
 
       - name: Regenerate PDF programme
         if: steps.diff.outputs.changed == 'true'
+        # Uses the Google Chrome preinstalled on the runner. Don't use Ubuntu's
+        # chromium-browser (a snap): it exits successfully without writing the PDF.
         run: |
-          CHROME=$(which chromium-browser) python scripts/programme_to_pdf.py
-        env:
-          CHROME: /usr/bin/chromium-browser
+          CHROME=$(which google-chrome) python scripts/programme_to_pdf.py
 
       - name: Commit and push if changed
         if: steps.diff.outputs.changed == 'true'
