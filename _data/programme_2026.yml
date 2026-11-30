@@ -360,7 +360,7 @@ days:
     - room: Menura (R107)
       rid: r1
       topic: Micro-evolution
-      chair: Ondi Crino (TBC)
+      chair: Ondi Crino
       items:
       - kind: talk
         start: "15:30"
@@ -836,7 +836,7 @@ days:
     tracks:
     - room: Menura (R107)
       rid: r1
-      chair: Ondi Crino (TBC)
+      chair: Ondi Crino
       items:
       - kind: speed
         start: "15:25"
