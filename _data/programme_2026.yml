@@ -6,7 +6,7 @@ conference: Evolution in the Gong 2026
 year: 2026
 timezone: Australia/Sydney
 pdf: /docs/2026/Evolution_in_the_Gong_2026_Programme.pdf
-updated: '2026-11-29'
+updated: '2026-11-30'
 source: Google Sheets – PUBLIC tab
 days:
 - date: '2026-12-01'
@@ -81,28 +81,22 @@ days:
         id: 20261202-r1-1100
       - kind: talk
         start: "11:15"
-        speaker: Alex Sotiropoulos
-        title: The genome evolution of the black root rot (<em>Berkeleyomyces</em>) fungi is shaped by repeat-induced point mutations
+        speaker: Joshua Thia
+        title: 'Let''s talk about sex (determination loci): Genomic insights from three Aphidiinae parasitoid wasps'
         end: "11:30"
         id: 20261202-r1-1115
       - kind: talk
         start: "11:30"
-        speaker: Joshua Thia
-        title: 'Let''s talk about sex (determination loci): Genomic insights from three Aphidiinae parasitoid wasps'
+        speaker: James Bickerstaff
+        title: Convergent genome evolution underpins the repeated evolution of the ambrosia symbiosis in beetles
         end: "11:45"
         id: 20261202-r1-1130
       - kind: talk
         start: "11:45"
-        speaker: James Bickerstaff
-        title: Convergent genome evolution underpins the repeated evolution of the ambrosia symbiosis in beetles
-        end: "12:00"
-        id: 20261202-r1-1145
-      - kind: talk
-        start: "12:00"
         speaker: Thomas Schmidt
         title: Evolutionary genomics of a natural <em>Wolbachia</em> superinfection in the dengue mosquito Aedes albopictus
-        end: "12:15"
-        id: 20261202-r1-1200
+        end: "12:00"
+        id: 20261202-r1-1145
     - room: Morelia (R104)
       rid: r2
       topic: Phylogenetics and comparative methods
@@ -443,7 +437,7 @@ days:
       - kind: talk
         start: "16:15"
         speaker: David Brito
-        title: Diet, not soil properties, explains morphological diversification in Australian fossorial elapids
+        title: 'Living underground: Phenotypic diversity and evolution of Australian fossorial elapid snakes'
         student: true
         end: "16:30"
         id: 20261202-r2-1615
@@ -612,7 +606,7 @@ days:
       - kind: talk
         start: "11:20"
         speaker: Felipe Triana
-        title: Tracing the macroevolutionary pathway of venom composition in Viperidae
+        title: Slithering towards a comprehensive snake venom database for evolutionary studies
         student: true
         end: "11:35"
         id: 20261203-r2-1120
@@ -737,7 +731,7 @@ days:
     - room: Morelia (R104)
       rid: r2
       topic: Speciation, species delimitation and systematics
-      chair: Helen Armstrong
+      chair: Stephen Zozaya
       items:
       - kind: talk
         start: "13:15"
@@ -1161,37 +1155,30 @@ days:
         id: 20261204-r2-1315
       - kind: talk
         start: "13:30"
-        speaker: Helen Armstrong
-        title: Exploring the evolutionary history of the Cryptogonimidae
+        speaker: Jia Chang
+        title: A new <em>Serratia</em> taxon found in a Trombidiform mite shows genomic evidence of host-adapation but is phylogenetically distinct from <em>Serratia symbiotica</em>
         student: true
         end: "13:45"
         id: 20261204-r2-1330
       - kind: talk
         start: "13:45"
-        speaker: Jia Chang
-        title: A new <em>Serratia</em> taxon found in a Trombidiform mite shows genomic evidence of host-adapation but is phylogenetically distinct from <em>Serratia symbiotica</em>
+        speaker: Sebastian Hayden
+        title: A new species sheds light on a southern radiation of Australian burrowing scorpions
         student: true
         end: "14:00"
         id: 20261204-r2-1345
       - kind: talk
         start: "14:00"
-        speaker: Sebastian Hayden
-        title: A new species sheds light on a southern radiation of Australian burrowing scorpions
-        student: true
+        speaker: Volker Framenau
+        title: 'Cupboard spiders in the wrong cupboard: Australia <em>Steatoda</em> are not that'
         end: "14:15"
         id: 20261204-r2-1400
       - kind: talk
         start: "14:15"
-        speaker: Volker Framenau
-        title: 'Cupboard spiders in the wrong cupboard: Australia <em>Steatoda</em> are not that'
-        end: "14:30"
-        id: 20261204-r2-1415
-      - kind: talk
-        start: "14:30"
         speaker: Christoph Hoepel
         title: 'The question of "paraphyletic species ": a case study in Tasmanian Mountain Shrimps (<em>Anaspides</em>, Malacostraca)'
-        end: "14:45"
-        id: 20261204-r2-1430
+        end: "14:30"
+        id: 20261204-r2-1415
     - room: Amenia (R102)
       rid: r3
       topic: Thermal biology and plasticity
