@@ -6,7 +6,7 @@ conference: Evolution in the Gong 2026
 year: 2026
 timezone: Australia/Sydney
 pdf: /docs/2026/Evolution_in_the_Gong_2026_Programme.pdf
-updated: '2026-11-30'
+updated: '2026-12-01'
 source: Google Sheets – PUBLIC tab
 days:
 - date: '2026-12-01'
@@ -581,16 +581,10 @@ days:
         id: 20261203-r1-1135
       - kind: talk
         start: "11:50"
-        speaker: Jodi Edwards
-        title: 'Before Time There Was Story: The Foundations of Indigenous Cultural Marine Science'
-        end: "12:05"
-        id: 20261203-r1-1150
-      - kind: talk
-        start: "12:05"
         speaker: Zhongqiu Li
         title: 'Learning to Solve, Learning Not to Cooperate: Physical and Social Cognition in Azure-winged Magpies'
-        end: "12:20"
-        id: 20261203-r1-1205
+        end: "12:05"
+        id: 20261203-r1-1150
     - room: Morelia (R104)
       rid: r2
       topic: Venom evolution
@@ -731,7 +725,7 @@ days:
     - room: Morelia (R104)
       rid: r2
       topic: Speciation, species delimitation and systematics
-      chair: Stephen Zozaya
+      chair: Ian Brennan
       items:
       - kind: talk
         start: "13:15"
@@ -1207,20 +1201,20 @@ days:
         id: 20261204-r3-1345
       - kind: talk
         start: "14:00"
-        speaker: Luisa Fitzpatrick
-        title: Senescence diverges across thermal environments in a wild reptile
+        speaker: Mylene Mariette
+        title: 'avian heat adaptation: an acoustic signal of heat alters embryonic blood brain barrier'
         end: "14:15"
         id: 20261204-r3-1400
       - kind: talk
         start: "14:15"
-        speaker: Mylene Mariette
-        title: 'avian heat adaptation: an acoustic signal of heat alters embryonic blood brain barrier'
+        speaker: Amanda Pettersen
+        title: Ultimate and proximate causes of variation in developmental thermal physiology in three-spined stickleback
         end: "14:30"
         id: 20261204-r3-1415
       - kind: talk
         start: "14:30"
-        speaker: Amanda Pettersen
-        title: Ultimate and proximate causes of variation in developmental thermal physiology in three-spined stickleback
+        speaker: Jodi Edwards
+        title: 'Before Time There Was Story: The Foundations of Indigenous Cultural Marine Science'
         end: "14:45"
         id: 20261204-r3-1430
   - type: break
