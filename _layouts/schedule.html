@@ -18,7 +18,25 @@ layout: base
 <main id="main-content" class="schedule" data-tz="{{ prog.timezone | default: 'Australia/Sydney' }}" data-year="{{ prog.year }}" data-conf="{{ prog.conference | escape }}">
 
   {%- if page.draft_banner -%}
+  {%- assign chg = prog.changes.items -%}
+  {%- if prog.changes and chg.size > 0 %}
+  <div class="draft-banner draft-banner--changes" role="status">
+    <strong>Schedule changes today</strong>
+    <span>{{ chg.size }} change{% if chg.size != 1 %}s{% endif %} since this morning{% assign n = chg | where: "type", "cancelled" | size %}{% if n > 0 %} &middot; {{ n }} cancelled{% endif %}{% assign n = chg | where: "type", "moved" | size %}{% if n > 0 %} &middot; {{ n }} moved{% endif %}{% assign n = chg | where: "type", "added" | size %}{% if n > 0 %} &middot; {{ n }} added{% endif %}</span>
+    <details class="draft-banner__details">
+      <summary>See what changed</summary>
+      <ul>
+        {%- for c in chg %}
+        <li><b class="chg chg--{{ c.type }}">{{ c.type | capitalize }}</b> {% if c.speaker != "" %}{{ c.speaker }}: {% endif %}{{ c.title }}{% if c.type == "moved" %} &mdash; now {{ c.day }} {{ c.start }}, {{ c.room }} (was {{ c.from }}){% else %} &mdash; {{ c.day }} {{ c.start }}, {{ c.room }}{% endif %}</li>
+        {%- endfor %}
+      </ul>
+    </details>
+  </div>
+  {%- elsif prog.changes %}
+  <div class="draft-banner draft-banner--changes" role="status"><strong>Schedule changes today</strong><span>No changes since this morning. Times and rooms may still change, so check back.</span></div>
+  {%- else %}
   <div class="draft-banner" role="note"><strong>Schedule may still change</strong><span>Times, rooms and sessions are subject to change. Check back for the latest updates.</span></div>
+  {%- endif %}
   {%- endif %}
 
   {%- comment -%} Toolbar (only shown when JS is running) {%- endcomment -%}

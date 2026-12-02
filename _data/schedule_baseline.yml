@@ -1,0 +1,1060 @@
+# Snapshot of the talks at the start of the day; see scripts/schedule_changes.py
+date: '2026-12-02'
+talks:
+- speaker: Prof Phil Byrne
+  title: 'The evolution of polyandry: causes and consequences'
+  date: '2026-12-02'
+  day: Wed 2
+  start: 09:10
+  room: 'Building 67: Menura (R107)'
+  key: 'prof phil byrne|the evolution of polyandry: causes and consequences'
+- speaker: Maxim Adams
+  title: Uncovering thousands of endosymbiont DNA transfer events within single cockroach genomes
+  date: '2026-12-02'
+  day: Wed 2
+  start: '10:30'
+  room: Menura (R107)
+  key: maxim adams|uncovering thousands of endosymbiont dna transfer events within single cockroach genomes
+- speaker: Rhiannon Schembri
+  title: Using linked reads to understand the evolution of chromosome inversions in Australian finches
+  date: '2026-12-02'
+  day: Wed 2
+  start: '10:45'
+  room: Menura (R107)
+  key: rhiannon schembri|using linked reads to understand the evolution of chromosome inversions in australian finches
+- speaker: Ethan Briggs
+  title: Investigating spider genome evolution with a new chromosome-level tarantula genome
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:00'
+  room: Menura (R107)
+  key: ethan briggs|investigating spider genome evolution with a new chromosome-level tarantula genome
+- speaker: Joshua Thia
+  title: 'Let''s talk about sex (determination loci): Genomic insights from three Aphidiinae parasitoid wasps'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:15'
+  room: Menura (R107)
+  key: 'joshua thia|let''s talk about sex (determination loci): genomic insights from three aphidiinae parasitoid wasps'
+- speaker: James Bickerstaff
+  title: Convergent genome evolution underpins the repeated evolution of the ambrosia symbiosis in beetles
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:30'
+  room: Menura (R107)
+  key: james bickerstaff|convergent genome evolution underpins the repeated evolution of the ambrosia symbiosis in beetles
+- speaker: Thomas Schmidt
+  title: Evolutionary genomics of a natural Wolbachia superinfection in the dengue mosquito Aedes albopictus
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:45'
+  room: Menura (R107)
+  key: thomas schmidt|evolutionary genomics of a natural wolbachia superinfection in the dengue mosquito aedes albopictus
+- speaker: Changsen Jiang
+  title: A bias in a popular phylogenetic model
+  date: '2026-12-02'
+  day: Wed 2
+  start: '10:30'
+  room: Morelia (R104)
+  key: changsen jiang|a bias in a popular phylogenetic model
+- speaker: Joshua Rowe
+  title: Nested Phylogenetic Collector Curves Reflect Occupancy Structure Analogous to Spatial Relationships
+  date: '2026-12-02'
+  day: Wed 2
+  start: '10:45'
+  room: Morelia (R104)
+  key: joshua rowe|nested phylogenetic collector curves reflect occupancy structure analogous to spatial relationships
+- speaker: Kira Lowe
+  title: 'oliveTree: An R Package for Human-Readable Ancestral Change Data and Annotated Phylogenetic Trees'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:00'
+  room: Morelia (R104)
+  key: 'kira lowe|olivetree: an r package for human-readable ancestral change data and annotated phylogenetic trees'
+- speaker: Simone Blomberg
+  title: 'The filling of trait space: what can we learn from evolutionary stochastic processes on trees?'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:15'
+  room: Morelia (R104)
+  key: 'simone blomberg|the filling of trait space: what can we learn from evolutionary stochastic processes on trees?'
+- speaker: Manuela Cascini
+  title: Evolutionary rates in living fossils across the Tree of Life
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:30'
+  room: Morelia (R104)
+  key: manuela cascini|evolutionary rates in living fossils across the tree of life
+- speaker: Jordan Douglas
+  title: The influence of life history, metabolism, and climate on the molecular evolution of the bats
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:45'
+  room: Morelia (R104)
+  key: jordan douglas|the influence of life history, metabolism, and climate on the molecular evolution of the bats
+- speaker: Simon Ho
+  title: The tempo and mode of molecular and morphological evolution
+  date: '2026-12-02'
+  day: Wed 2
+  start: '12:00'
+  room: Morelia (R104)
+  key: simon ho|the tempo and mode of molecular and morphological evolution
+- speaker: Julian Brown
+  title: Exploring the under-studied diversity of Australian tephritid fruit fly parasitoids with genomics
+  date: '2026-12-02'
+  day: Wed 2
+  start: '10:30'
+  room: Amenia (R102)
+  key: julian brown|exploring the under-studied diversity of australian tephritid fruit fly parasitoids with genomics
+- speaker: Liam Foley
+  title: Uncovering Australia's hidden radiation of endemic cluster flies through integrative museomics
+  date: '2026-12-02'
+  day: Wed 2
+  start: '10:45'
+  room: Amenia (R102)
+  key: liam foley|uncovering australia's hidden radiation of endemic cluster flies through integrative museomics
+- speaker: Encui Wang
+  title: Integrative systematics reveals hidden diversity in the parasitic Calliphora flexipenis species-group of Australian Calliphorinae
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:00'
+  room: Amenia (R102)
+  key: encui wang|integrative systematics reveals hidden diversity in the parasitic calliphora flexipenis species-group of australian calliphorinae
+- speaker: Perry Beasley-Hall
+  title: 'Aola Richards: a trailblazing entomologist with a "creepy" cave cricket legacy'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:15'
+  room: Amenia (R102)
+  key: 'perry beasley-hall|aola richards: a trailblazing entomologist with a "creepy" cave cricket legacy'
+- speaker: Rosalyn Gloag
+  title: Mito-nuclear divergence and barrier loci in the hybrid zones of Australian stingless bees
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:30'
+  room: Amenia (R102)
+  key: rosalyn gloag|mito-nuclear divergence and barrier loci in the hybrid zones of australian stingless bees
+- speaker: Mengjie Jin
+  title: 'Phylogeny of Australian Heliozelidae (Lepidoptera: Adeloidea)'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '11:45'
+  room: Amenia (R102)
+  key: 'mengjie jin|phylogeny of australian heliozelidae (lepidoptera: adeloidea)'
+- speaker: Taia Artemov
+  title: Developing AI-assisted methods for describing, quantifying, and monitoring insect biodiversity
+  date: '2026-12-02'
+  day: Wed 2
+  start: '12:00'
+  room: Amenia (R102)
+  key: taia artemov|developing ai-assisted methods for describing, quantifying, and monitoring insect biodiversity
+- speaker: Maddison Teys
+  title: Uncovering the genomics and spatial patterns of Pharohylaeus lactiferus
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:15'
+  room: Menura (R107)
+  key: maddison teys|uncovering the genomics and spatial patterns of pharohylaeus lactiferus
+- speaker: Hafiza Sehrish Kiani
+  title: 'Eco-Evolutionary Dynamics of the Duckweed Microbiome: Towards a Self-Sustaining Ecosystem'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:30'
+  room: Menura (R107)
+  key: 'hafiza sehrish kiani|eco-evolutionary dynamics of the duckweed microbiome: towards a self-sustaining ecosystem'
+- speaker: Katarina Stuart
+  title: 'Concordant landscape patterns of population demography and genetic diversity: links to fitness across restoration-relevant species'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:45'
+  room: Menura (R107)
+  key: 'katarina stuart|concordant landscape patterns of population demography and genetic diversity: links to fitness across restoration-relevant species'
+- speaker: Renee Firman
+  title: Genomic signatures of Pleistocene climatic fluctuation in Australian pebble mound mice
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:00'
+  room: Menura (R107)
+  key: renee firman|genomic signatures of pleistocene climatic fluctuation in australian pebble mound mice
+- speaker: Christopher Friesen
+  title: 'Stuck in the middle: phenotypes, genome and geography in the painted dragon (Ctenophorus pictus)'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:15'
+  room: Menura (R107)
+  key: 'christopher friesen|stuck in the middle: phenotypes, genome and geography in the painted dragon (ctenophorus pictus)'
+- speaker: Giorgio Muneretto
+  title: Exploring the genomic, phylogeographic and adaptive landscapes of the native shrub Calothamnus quadrifidus
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:15'
+  room: Morelia (R104)
+  key: giorgio muneretto|exploring the genomic, phylogeographic and adaptive landscapes of the native shrub calothamnus quadrifidus
+- speaker: Kamryn Carter
+  title: 'Freaky frogday: phylogenomics explains evolution and introgression in a complex of Australian toadlets'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:30'
+  room: Morelia (R104)
+  key: 'kamryn carter|freaky frogday: phylogenomics explains evolution and introgression in a complex of australian toadlets'
+- speaker: Maha Yudha Samawi
+  title: Reconstructing the Biogeographic History of White-Toothed Shrews (Crocidura Wagler 1832) in the Indo-Australian Archipelago
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:45'
+  room: Morelia (R104)
+  key: maha yudha samawi|reconstructing the biogeographic history of white-toothed shrews (crocidura wagler 1832) in the indo-australian archipelago
+- speaker: Consolata Nanjala
+  title: Unravelling the evolutionary history of the hyperdiverse genus Bulbophyllum (Orchidaceae) in Southeast Asia and Australasia
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:00'
+  room: Morelia (R104)
+  key: consolata nanjala|unravelling the evolutionary history of the hyperdiverse genus bulbophyllum (orchidaceae) in southeast asia and australasia
+- speaker: Christopher Vournazos
+  title: Uncovering the ecologies of small-bodied dinosaurs
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:15'
+  room: Morelia (R104)
+  key: christopher vournazos|uncovering the ecologies of small-bodied dinosaurs
+- speaker: Lyn Cook
+  title: 'Macs tracks: debogging the history of Stuart''s Central Australian "palm"'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:30'
+  room: Morelia (R104)
+  key: 'lyn cook|macs tracks: debogging the history of stuart''s central australian "palm"'
+- speaker: Millicent Oulo
+  title: Phylogenomic and evolutionary analysis of Sword sedges (Lepidosperma)
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:45'
+  room: Morelia (R104)
+  key: millicent oulo|phylogenomic and evolutionary analysis of sword sedges (lepidosperma)
+- speaker: Kyungwoon Min
+  title: What is the effect of nutritionally modified larval condition on adult lifespan in Drosophila melanogaster??
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:15'
+  room: Amenia (R102)
+  key: kyungwoon min|what is the effect of nutritionally modified larval condition on adult lifespan in drosophila melanogaster??
+- speaker: Harry Mortimer
+  title: 'Forms in Flow: Spatial and temporal plasticity in body shape between and within wild arid fish populations'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:30'
+  room: Amenia (R102)
+  key: 'harry mortimer|forms in flow: spatial and temporal plasticity in body shape between and within wild arid fish populations'
+- speaker: Aidan Stuckey
+  title: 'pleiotropy or modularity: genomic architecture of body shape plasticity'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '13:45'
+  room: Amenia (R102)
+  key: 'aidan stuckey|pleiotropy or modularity: genomic architecture of body shape plasticity'
+- speaker: Eva Sulkova
+  title: How does combined thermal-nutritional stress affect wing and ovary development and associated life-history traits in Drosophila melanogaster
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:00'
+  room: Amenia (R102)
+  key: eva sulkova|how does combined thermal-nutritional stress affect wing and ovary development and associated life-history traits in drosophila melanogaster
+- speaker: Andre Nogueira Alves
+  title: Why won't it fix? The mystery of the Cyp6g1 polymorphism
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:15'
+  room: Amenia (R102)
+  key: andre nogueira alves|why won't it fix? the mystery of the cyp6g1 polymorphism
+- speaker: Hayley Cameron
+  title: Re-evaluating the evidence for transgenerational plasticity
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:30'
+  room: Amenia (R102)
+  key: hayley cameron|re-evaluating the evidence for transgenerational plasticity
+- speaker: Matthew Piper
+  title: The way nutrition shapes Drosophila life histories
+  date: '2026-12-02'
+  day: Wed 2
+  start: '14:45'
+  room: Amenia (R102)
+  key: matthew piper|the way nutrition shapes drosophila life histories
+- speaker: Jonas Courtalon
+  title: 'Benign but not harmless: tumours hinder fitness-related performance and competitiveness in a predatory freshwater planarian'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '15:30'
+  room: Menura (R107)
+  key: 'jonas courtalon|benign but not harmless: tumours hinder fitness-related performance and competitiveness in a predatory freshwater planarian'
+- speaker: Grace Day
+  title: Understanding Disease Resilience in a Critically Endangered Dolphin Species
+  date: '2026-12-02'
+  day: Wed 2
+  start: '15:45'
+  room: Menura (R107)
+  key: grace day|understanding disease resilience in a critically endangered dolphin species
+- speaker: Anuk Jayasinghe
+  title: Mitochondrial Genetic effects on Wolbachia Fitness Traits in Drosophila melanogaster.
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:00'
+  room: Menura (R107)
+  key: anuk jayasinghe|mitochondrial genetic effects on wolbachia fitness traits in drosophila melanogaster.
+- speaker: Naomi Laven
+  title: 'The clone wars: physiological consequences of mitonuclear discordance in hybrid parthenogens'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:15'
+  room: Menura (R107)
+  key: 'naomi laven|the clone wars: physiological consequences of mitonuclear discordance in hybrid parthenogens'
+- speaker: Robert Laird
+  title: Linking parental age, offspring fitness, and population dynamics in an aquatic plant
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:30'
+  room: Menura (R107)
+  key: robert laird|linking parental age, offspring fitness, and population dynamics in an aquatic plant
+- speaker: Jan Engelstaedter
+  title: Quantifying the mutational spectrum of antibiotic resistance
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:45'
+  room: Menura (R107)
+  key: jan engelstaedter|quantifying the mutational spectrum of antibiotic resistance
+- speaker: Matt Hall
+  title: Hotter, faster, sicker? Warming shifts the cost of infection from individuals to populations
+  date: '2026-12-02'
+  day: Wed 2
+  start: '17:00'
+  room: Menura (R107)
+  key: matt hall|hotter, faster, sicker? warming shifts the cost of infection from individuals to populations
+- speaker: Guoyi Zhang
+  title: 'How to coil a shell: Twist in camaenid land snail evolution'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '15:30'
+  room: Morelia (R104)
+  key: 'guoyi zhang|how to coil a shell: twist in camaenid land snail evolution'
+- speaker: Cameron Dodd
+  title: Convergent cochlea morphology as a signal of arid adaptation in the Sminthopsinae
+  date: '2026-12-02'
+  day: Wed 2
+  start: '15:45'
+  room: Morelia (R104)
+  key: cameron dodd|convergent cochlea morphology as a signal of arid adaptation in the sminthopsinae
+- speaker: Danelle van den Berg
+  title: The evolutionary link between diet and habitat choice in Australian marsupials
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:00'
+  room: Morelia (R104)
+  key: danelle van den berg|the evolutionary link between diet and habitat choice in australian marsupials
+- speaker: David Brito
+  title: 'Living underground: Phenotypic diversity and evolution of Australian fossorial elapid snakes'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:15'
+  room: Morelia (R104)
+  key: 'david brito|living underground: phenotypic diversity and evolution of australian fossorial elapid snakes'
+- speaker: Daniel Hoops
+  title: Neuroanatomical variation in snakes
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:30'
+  room: Morelia (R104)
+  key: daniel hoops|neuroanatomical variation in snakes
+- speaker: Nikolas Johnston
+  title: 'Bling flies: the repeated evolution of golden Australian blowflies'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:45'
+  room: Morelia (R104)
+  key: 'nikolas johnston|bling flies: the repeated evolution of golden australian blowflies'
+- speaker: Christen Mirth
+  title: Genetic variation in body size traits across environments
+  date: '2026-12-02'
+  day: Wed 2
+  start: '17:00'
+  room: Morelia (R104)
+  key: christen mirth|genetic variation in body size traits across environments
+- speaker: Yuxin Hou
+  title: 'Evolutionary history of brood-parasitic bronze-cuckoos: towards testing cospeciation with their hosts'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '15:30'
+  room: Amenia (R102)
+  key: 'yuxin hou|evolutionary history of brood-parasitic bronze-cuckoos: towards testing cospeciation with their hosts'
+- speaker: Maddison Howie
+  title: 'Genetic associations with antipredator behaviour: towards whole-genome, multi-species approaches'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '15:45'
+  room: Amenia (R102)
+  key: 'maddison howie|genetic associations with antipredator behaviour: towards whole-genome, multi-species approaches'
+- speaker: Caleb Wellard
+  title: 'Keeping time to hatch: impacts of rhythmic light and temperature cues on hatch timing in chicks'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:00'
+  room: Amenia (R102)
+  key: 'caleb wellard|keeping time to hatch: impacts of rhythmic light and temperature cues on hatch timing in chicks'
+- speaker: Yuxuan Zhao
+  title: Comparative Analyses Reveal Attenuation of Circadian Organisation in Australian Subterranean Diving Beetles
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:15'
+  room: Amenia (R102)
+  key: yuxuan zhao|comparative analyses reveal attenuation of circadian organisation in australian subterranean diving beetles
+- speaker: Ewan Auld
+  title: 'Calling against the clock: amphibian chytrid fungus infection effects calling investment in male Brown Toadlets (Pseudophryne bibronii)'
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:30'
+  room: Amenia (R102)
+  key: 'ewan auld|calling against the clock: amphibian chytrid fungus infection effects calling investment in male brown toadlets (pseudophryne bibronii)'
+- speaker: Tsering Chan
+  title: Sex-Specific responses to lungworm infection in cane toads
+  date: '2026-12-02'
+  day: Wed 2
+  start: '16:45'
+  room: Amenia (R102)
+  key: tsering chan|sex-specific responses to lungworm infection in cane toads
+- speaker: Evie Cotterill
+  title: Intergenerational effects of bisphenol S on movement and reproduction at different temperatures in zebrafish
+  date: '2026-12-02'
+  day: Wed 2
+  start: '17:00'
+  room: Amenia (R102)
+  key: evie cotterill|intergenerational effects of bisphenol s on movement and reproduction at different temperatures in zebrafish
+- speaker: Dr Ian Brennan
+  title: Oz-versification. Do Australian animals show adaptive syndromes?
+  date: '2026-12-03'
+  day: Thu 3
+  start: 09:00
+  room: 'Building 67: Menura (R107)'
+  key: dr ian brennan|oz-versification. do australian animals show adaptive syndromes?
+- speaker: Dr Li "Living" Yun
+  title: 'Endless forms most charming: ecomorphological diversification of beetles'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '10:20'
+  room: 'Building 67: Menura (R107)'
+  key: 'dr li "living" yun|endless forms most charming: ecomorphological diversification of beetles'
+- speaker: Disha Chaudhary
+  title: Molecular dynamics of co-evolution in experimental populations.
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:05'
+  room: Menura (R107)
+  key: disha chaudhary|molecular dynamics of co-evolution in experimental populations.
+- speaker: Jack Price
+  title: Simulating the effects of complexity in genetic architecture on evolution
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:20'
+  room: Menura (R107)
+  key: jack price|simulating the effects of complexity in genetic architecture on evolution
+- speaker: Alistair Senior
+  title: Scientists (i.e., me) say this simple diet trick could knock 4 years off your biological clock in just 4 weeks!
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:35'
+  room: Menura (R107)
+  key: alistair senior|scientists (i.e., me) say this simple diet trick could knock 4 years off your biological clock in just 4 weeks!
+- speaker: Zhongqiu Li
+  title: 'Learning to Solve, Learning Not to Cooperate: Physical and Social Cognition in Azure-winged Magpies'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:50'
+  room: Menura (R107)
+  key: 'zhongqiu li|learning to solve, learning not to cooperate: physical and social cognition in azure-winged magpies'
+- speaker: Katherine Jordan
+  title: Variation in the clotting strength of brown snake (Pseudonaja) venom and implications for antivenom efficacy
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:05'
+  room: Morelia (R104)
+  key: katherine jordan|variation in the clotting strength of brown snake (pseudonaja) venom and implications for antivenom efficacy
+- speaker: Felipe Triana
+  title: Slithering towards a comprehensive snake venom database for evolutionary studies
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:20'
+  room: Morelia (R104)
+  key: felipe triana|slithering towards a comprehensive snake venom database for evolutionary studies
+- speaker: Navaneel Sarangi
+  title: A Toxic Arsenal - Evolutionary underpinnings of venom composition in snakes
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:35'
+  room: Morelia (R104)
+  key: navaneel sarangi|a toxic arsenal - evolutionary underpinnings of venom composition in snakes
+- speaker: Juanita Rodriguez
+  title: Uncovering the evolution of spider wasp venoms from fresh and museum specimens
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:50'
+  room: Morelia (R104)
+  key: juanita rodriguez|uncovering the evolution of spider wasp venoms from fresh and museum specimens
+- speaker: Andrew Walker
+  title: Genome of venomous caterpillar Doratifera vulnerans reveals recruitment of immune peptides and their adaptation as pain-inducing toxins
+  date: '2026-12-03'
+  day: Thu 3
+  start: '12:05'
+  room: Morelia (R104)
+  key: andrew walker|genome of venomous caterpillar doratifera vulnerans reveals recruitment of immune peptides and their adaptation as pain-inducing toxins
+- speaker: Divyangi Pandit
+  title: 'Hook, Line, and Swimmer!: Investigating the evolution of the bacterial flagellar filament proteins'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:05'
+  room: Amenia (R102)
+  key: 'divyangi pandit|hook, line, and swimmer!: investigating the evolution of the bacterial flagellar filament proteins'
+- speaker: Jasmine Saghafifar
+  title: Profile-mixture models for viral protein evolution
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:20'
+  room: Amenia (R102)
+  key: jasmine saghafifar|profile-mixture models for viral protein evolution
+- speaker: Alvaro Conca Esquembre
+  title: 'Captivity leaves a microbial footprint: the gut microbiome of the Lord Howe Island stick insect'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:35'
+  room: Amenia (R102)
+  key: 'alvaro conca esquembre|captivity leaves a microbial footprint: the gut microbiome of the lord howe island stick insect'
+- speaker: Ryan O'Donnell
+  title: 'The Tightrope Hypothesis: Reconsidering the orchid mycorrhizal ''symbiosis'' as a controlled plant-pathogen interaction'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '11:50'
+  room: Amenia (R102)
+  key: 'ryan o''donnell|the tightrope hypothesis: reconsidering the orchid mycorrhizal ''symbiosis'' as a controlled plant-pathogen interaction'
+- speaker: Bethany Hoye
+  title: Bacterial pathogen evolution in an era of global change
+  date: '2026-12-03'
+  day: Thu 3
+  start: '12:05'
+  room: Amenia (R102)
+  key: bethany hoye|bacterial pathogen evolution in an era of global change
+- speaker: Xinyi Liu
+  title: 'The Effects of Micro-plastics on the Fitness of Marine Animals: a Meta-analysis'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:15'
+  room: Menura (R107)
+  key: 'xinyi liu|the effects of micro-plastics on the fitness of marine animals: a meta-analysis'
+- speaker: Adi Nugroho
+  title: Adaptive variants show stronger a genetic diversity area relationship than neutral variants in rusa deer (Cervus timorensis) introduced populations
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:30'
+  room: Menura (R107)
+  key: adi nugroho|adaptive variants show stronger a genetic diversity area relationship than neutral variants in rusa deer (cervus timorensis) introduced populations
+- speaker: Ting Yin
+  title: Understanding adaptive patterns in Alpine ash (Eucalyptus delegatensis) in a changing climate
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:45'
+  room: Menura (R107)
+  key: ting yin|understanding adaptive patterns in alpine ash (eucalyptus delegatensis) in a changing climate
+- speaker: Chandler Tsz To Tsang
+  title: 'Epigenetic mechanism of thermal acclimation: acclimation of performance is decoupled from reproductive fitness'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:00'
+  room: Menura (R107)
+  key: 'chandler tsz to tsang|epigenetic mechanism of thermal acclimation: acclimation of performance is decoupled from reproductive fitness'
+- speaker: Jade Kannangara
+  title: 'More than a powerhouse: Unravelling the Mitochondrial Role in Climate Adaptation'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:15'
+  room: Menura (R107)
+  key: 'jade kannangara|more than a powerhouse: unravelling the mitochondrial role in climate adaptation'
+- speaker: Carla Sgro
+  title: Climatic adaptation and species' ranges
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:30'
+  room: Menura (R107)
+  key: carla sgro|climatic adaptation and species' ranges
+- speaker: Brooke Zanco
+  title: Does mother know best? Evolutionary narrowing of biotic interactions due to climate change could compromise future population resilience in a UK butterfly
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:45'
+  room: Menura (R107)
+  key: brooke zanco|does mother know best? evolutionary narrowing of biotic interactions due to climate change could compromise future population resilience in a uk butterfly
+- speaker: Reilly Seet
+  title: Insect-microbe symbiosis as a driver of speciation in Australian stingless bees
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:15'
+  room: Morelia (R104)
+  key: reilly seet|insect-microbe symbiosis as a driver of speciation in australian stingless bees
+- speaker: Jenny Wang
+  title: 'Species boundaries and drivers of evolution in a species complex of fairy wrasses (Labridae: Cirrhilabrus)'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:30'
+  room: Morelia (R104)
+  key: 'jenny wang|species boundaries and drivers of evolution in a species complex of fairy wrasses (labridae: cirrhilabrus)'
+- speaker: Jackson Rendall
+  title: Population genomics and connectivity in a jarrah forest endemic trapdoor spider
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:45'
+  room: Morelia (R104)
+  key: jackson rendall|population genomics and connectivity in a jarrah forest endemic trapdoor spider
+- speaker: Felipe Lin
+  title: 'Dual mitochondrial capture shaped mito-nuclear discordance in sky-island skinks (Scincidae: Sphenomorphus)'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:00'
+  room: Morelia (R104)
+  key: 'felipe lin|dual mitochondrial capture shaped mito-nuclear discordance in sky-island skinks (scincidae: sphenomorphus)'
+- speaker: Patricia Lu-Irving
+  title: Invasive lantana in Australia comprises multiple taxa and hybrids
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:15'
+  room: Morelia (R104)
+  key: patricia lu-irving|invasive lantana in australia comprises multiple taxa and hybrids
+- speaker: Stephen Zozaya
+  title: Underestimating admixture is easy
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:30'
+  room: Morelia (R104)
+  key: stephen zozaya|underestimating admixture is easy
+- speaker: Incheol Shin
+  title: Is bigger better? The evolution and function of exaggerated weapons in bulb mites
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:15'
+  room: Amenia (R102)
+  key: incheol shin|is bigger better? the evolution and function of exaggerated weapons in bulb mites
+- speaker: Lachlan King
+  title: Sexual dimorphism of mutational effects for Drosophila wing shape
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:30'
+  room: Amenia (R102)
+  key: lachlan king|sexual dimorphism of mutational effects for drosophila wing shape
+- speaker: Aadhi Ramkumar
+  title: Cloaked in darkness - Are darker female seed beetles more attractive to males?
+  date: '2026-12-03'
+  day: Thu 3
+  start: '13:45'
+  room: Amenia (R102)
+  key: aadhi ramkumar|cloaked in darkness - are darker female seed beetles more attractive to males?
+- speaker: Patricia Slattery
+  title: 'Fancy facades and pigment preferences: are the colourful faces of male bees sexy?'
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:00'
+  room: Amenia (R102)
+  key: 'patricia slattery|fancy facades and pigment preferences: are the colourful faces of male bees sexy?'
+- speaker: Vicky Ying
+  title: How do pre-copulatory male behaviours affect female fitness? Insights from a facultatively parthenogenetic stick insect
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:15'
+  room: Amenia (R102)
+  key: vicky ying|how do pre-copulatory male behaviours affect female fitness? insights from a facultatively parthenogenetic stick insect
+- speaker: Keith Bayless
+  title: Patterns underlying the evolution of stalk eyes in multiple lineages of flies
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:30'
+  room: Amenia (R102)
+  key: keith bayless|patterns underlying the evolution of stalk eyes in multiple lineages of flies
+- speaker: Keaghan Yaxley
+  title: The evolution of semelparity in response to intense sexual competition and sexual conflict
+  date: '2026-12-03'
+  day: Thu 3
+  start: '14:45'
+  room: Amenia (R102)
+  key: keaghan yaxley|the evolution of semelparity in response to intense sexual competition and sexual conflict
+- speaker: Dr Iliana Medina
+  title: 'Taking it to the nest-level: Building as a superpower'
+  date: '2026-12-04'
+  day: Fri 4
+  start: 09:00
+  room: 'Building 67: Menura (R107)'
+  key: 'dr iliana medina|taking it to the nest-level: building as a superpower'
+- speaker: Dr Carmen Da Silva
+  title: Nest microclimates drive evolution of heat tolerance in Australian native bees
+  date: '2026-12-04'
+  day: Fri 4
+  start: '10:20'
+  room: 'Building 67: Menura (R107)'
+  key: dr carmen da silva|nest microclimates drive evolution of heat tolerance in australian native bees
+- speaker: Dineth Pathirana
+  title: Oviparity, viviparity, and transitional pregnancy in the lizard Saiphos equalis
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:05'
+  room: Menura (R107)
+  key: dineth pathirana|oviparity, viviparity, and transitional pregnancy in the lizard saiphos equalis
+- speaker: Lizz Peni-Pearson
+  title: Single-cell analysis of the placenta of a live bearing lizard, Pseudemoia entrecasteauxii
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:20'
+  room: Menura (R107)
+  key: lizz peni-pearson|single-cell analysis of the placenta of a live bearing lizard, pseudemoia entrecasteauxii
+- speaker: Camilla Whittington
+  title: Evolution of male pregnancy
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:35'
+  room: Menura (R107)
+  key: camilla whittington|evolution of male pregnancy
+- speaker: Claudia Crowther
+  title: Paying the Ultimate Price
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:50'
+  room: Menura (R107)
+  key: claudia crowther|paying the ultimate price
+- speaker: Lisa Schwanz
+  title: Genetic and environmental influences on sex determination
+  date: '2026-12-04'
+  day: Fri 4
+  start: '12:05'
+  room: Menura (R107)
+  key: lisa schwanz|genetic and environmental influences on sex determination
+- speaker: Putter Tiatragul
+  title: Optimising genetic diversity in group-breeding corroboree frogs
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:05'
+  room: Morelia (R104)
+  key: putter tiatragul|optimising genetic diversity in group-breeding corroboree frogs
+- speaker: Shengyao Lin
+  title: 'Population genomics of Uperoleia daviesae (Anura: Myobatrachidae) highlights the vulnerability of naturally fragmented short-range endemics to urban development'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:20'
+  room: Morelia (R104)
+  key: 'shengyao lin|population genomics of uperoleia daviesae (anura: myobatrachidae) highlights the vulnerability of naturally fragmented short-range endemics to urban development'
+- speaker: Lucy Ockert
+  title: 'From colonies to captivity: using genomics to inform conservation of little penguins'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:35'
+  room: Morelia (R104)
+  key: 'lucy ockert|from colonies to captivity: using genomics to inform conservation of little penguins'
+- speaker: James Weppner
+  title: Using genetic data to understanding the impact of landscape on movement of the Southern Greater Glider
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:50'
+  room: Morelia (R104)
+  key: james weppner|using genetic data to understanding the impact of landscape on movement of the southern greater glider
+- speaker: Felix James
+  title: 'Rare but promising: Resistance to myrtle rust and genetic diversity in a declining paperbark support assisted evolution'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '12:05'
+  room: Morelia (R104)
+  key: 'felix james|rare but promising: resistance to myrtle rust and genetic diversity in a declining paperbark support assisted evolution'
+- speaker: Hongyuan Chen
+  title: 'When a Warning Leaves a Mark: Epigenetic responses to alarm cue exposure in cane toads'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:05'
+  room: Amenia (R102)
+  key: 'hongyuan chen|when a warning leaves a mark: epigenetic responses to alarm cue exposure in cane toads'
+- speaker: Neve Kelly
+  title: 'Do repeat invasions have the same genetic signature: Using population genetics to inform management of an active invasion'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:20'
+  room: Amenia (R102)
+  key: 'neve kelly|do repeat invasions have the same genetic signature: using population genetics to inform management of an active invasion'
+- speaker: Henry North
+  title: Bidirectional adaptive introgression of insecticide resistance between native and invasive species
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:35'
+  room: Amenia (R102)
+  key: henry north|bidirectional adaptive introgression of insecticide resistance between native and invasive species
+- speaker: Jonathan Wilson
+  title: Pangenomes and population genomics reveal more complexity at an already complex insecticide resistance locus
+  date: '2026-12-04'
+  day: Fri 4
+  start: '11:50'
+  room: Amenia (R102)
+  key: jonathan wilson|pangenomes and population genomics reveal more complexity at an already complex insecticide resistance locus
+- speaker: James Dorey
+  title: Weather, you want it or not? Extracting a new type of climate variable for eco-evolutionary enquiry
+  date: '2026-12-04'
+  day: Fri 4
+  start: '12:05'
+  room: Amenia (R102)
+  key: james dorey|weather, you want it or not? extracting a new type of climate variable for eco-evolutionary enquiry
+- speaker: Ziqi Shen
+  title: Evolution of Central Carbon Metabolism across the Tree of Life
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:15'
+  room: Menura (R107)
+  key: ziqi shen|evolution of central carbon metabolism across the tree of life
+- speaker: Anuj Shinde
+  title: Patterns of Species & Functional Diversity in Australian Frogs
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:30'
+  room: Menura (R107)
+  key: anuj shinde|patterns of species & functional diversity in australian frogs
+- speaker: Chenyue Yang
+  title: Macroevolution of flexibility in bird nest-building behaviour
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:45'
+  room: Menura (R107)
+  key: chenyue yang|macroevolution of flexibility in bird nest-building behaviour
+- speaker: Eleanor Hay
+  title: Mutualistic microbes drive niche expansion yet constrain diversification
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:00'
+  room: Menura (R107)
+  key: eleanor hay|mutualistic microbes drive niche expansion yet constrain diversification
+- speaker: Alexandra McQueen
+  title: 'The evolutionary ecology of hatch timing in wild birds: effects of daylight across ecologically diverse species'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:15'
+  room: Menura (R107)
+  key: 'alexandra mcqueen|the evolutionary ecology of hatch timing in wild birds: effects of daylight across ecologically diverse species'
+- speaker: Andre Wanderley do Prado
+  title: 'Revising Artoria (Araneae: Lycosidae): uncovering the diversity of Australia''s most speciose wolf spider genus'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:30'
+  room: Menura (R107)
+  key: 'andre wanderley do prado|revising artoria (araneae: lycosidae): uncovering the diversity of australia''s most speciose wolf spider genus'
+- speaker: Andy Austin
+  title: The Decadal Plan for taxonomy and biosystematics
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:15'
+  room: Morelia (R104)
+  key: andy austin|the decadal plan for taxonomy and biosystematics
+- speaker: Jia Chang
+  title: A new Serratia taxon found in a Trombidiform mite shows genomic evidence of host-adapation but is phylogenetically distinct from Serratia symbiotica
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:30'
+  room: Morelia (R104)
+  key: jia chang|a new serratia taxon found in a trombidiform mite shows genomic evidence of host-adapation but is phylogenetically distinct from serratia symbiotica
+- speaker: Sebastian Hayden
+  title: A new species sheds light on a southern radiation of Australian burrowing scorpions
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:45'
+  room: Morelia (R104)
+  key: sebastian hayden|a new species sheds light on a southern radiation of australian burrowing scorpions
+- speaker: Volker Framenau
+  title: 'Cupboard spiders in the wrong cupboard: Australia Steatoda are not that'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:00'
+  room: Morelia (R104)
+  key: 'volker framenau|cupboard spiders in the wrong cupboard: australia steatoda are not that'
+- speaker: Christoph Hoepel
+  title: 'The question of "paraphyletic species ": a case study in Tasmanian Mountain Shrimps (Anaspides, Malacostraca)'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:15'
+  room: Morelia (R104)
+  key: 'christoph hoepel|the question of "paraphyletic species ": a case study in tasmanian mountain shrimps (anaspides, malacostraca)'
+- speaker: Qian Hu
+  title: Developmental plasticity in response to incubation temperature varies with reproductive ecology in birds
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:15'
+  room: Amenia (R102)
+  key: qian hu|developmental plasticity in response to incubation temperature varies with reproductive ecology in birds
+- speaker: Chenke Zang
+  title: Effects of thermal stress on cognition, stress hormones, and parental care in zebra finches
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:30'
+  room: Amenia (R102)
+  key: chenke zang|effects of thermal stress on cognition, stress hormones, and parental care in zebra finches
+- speaker: Joshua Hufton
+  title: Temperature and sex-dependent differential methylation in the Swedish sand lizard (Lacerta agilis)
+  date: '2026-12-04'
+  day: Fri 4
+  start: '13:45'
+  room: Amenia (R102)
+  key: joshua hufton|temperature and sex-dependent differential methylation in the swedish sand lizard (lacerta agilis)
+- speaker: Mylene Mariette
+  title: 'avian heat adaptation: an acoustic signal of heat alters embryonic blood brain barrier'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:00'
+  room: Amenia (R102)
+  key: 'mylene mariette|avian heat adaptation: an acoustic signal of heat alters embryonic blood brain barrier'
+- speaker: Amanda Pettersen
+  title: Ultimate and proximate causes of variation in developmental thermal physiology in three-spined stickleback
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:15'
+  room: Amenia (R102)
+  key: amanda pettersen|ultimate and proximate causes of variation in developmental thermal physiology in three-spined stickleback
+- speaker: Jodi Edwards
+  title: 'Before Time There Was Story: The Foundations of Indigenous Cultural Marine Science'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '14:30'
+  room: Amenia (R102)
+  key: 'jodi edwards|before time there was story: the foundations of indigenous cultural marine science'
+- speaker: Grace Anthes
+  title: Cortical cross-sectional geometry and implications of cortical heterogeneity in ecological predictions in primates
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:15'
+  room: Menura (R107)
+  key: grace anthes|cortical cross-sectional geometry and implications of cortical heterogeneity in ecological predictions in primates
+- speaker: Nicholas Joris Fleck
+  title: Frankenskink - Straightening 3D meshes to address questions in morphological evolution
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:30'
+  room: Menura (R107)
+  key: nicholas joris fleck|frankenskink - straightening 3d meshes to address questions in morphological evolution
+- speaker: Lochlan Paterson-Crisp
+  title: Understanding the unique teeth of shark toothed dolphins
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:45'
+  room: Menura (R107)
+  key: lochlan paterson-crisp|understanding the unique teeth of shark toothed dolphins
+- speaker: Elizabeth Surovic
+  title: 'The water-to-land transition in Gobiidae: Morphological convergence and the evolution of terrestrial Bauplans'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:00'
+  room: Menura (R107)
+  key: 'elizabeth surovic|the water-to-land transition in gobiidae: morphological convergence and the evolution of terrestrial bauplans'
+- speaker: Shizhi Yao
+  title: 'How fish move on land: A comparative study of pectoral and caudal fin anatomy in aquatic and amphibious blennies and gobies.'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:15'
+  room: Menura (R107)
+  key: 'shizhi yao|how fish move on land: a comparative study of pectoral and caudal fin anatomy in aquatic and amphibious blennies and gobies.'
+- speaker: Ryan Dallas
+  title: The cranial morphology of the invasive red fox (Vulpes vulpes) in Southern and Eastern Australia
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:30'
+  room: Menura (R107)
+  key: ryan dallas|the cranial morphology of the invasive red fox (vulpes vulpes) in southern and eastern australia
+- speaker: Trevor Wilson
+  title: Floral evolution and morphological losses in Australia's endemic mints (Lamiaceae) Lamiaceae systematics flower
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:45'
+  room: Menura (R107)
+  key: trevor wilson|floral evolution and morphological losses in australia's endemic mints (lamiaceae) lamiaceae systematics flower
+- speaker: Wesley Read
+  title: How many species do you see? (Gehyra nana)
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:15'
+  room: Morelia (R104)
+  key: wesley read|how many species do you see? (gehyra nana)
+- speaker: Saphira Bloom-Quinn
+  title: The epiphytic moss subfamily Macromitrioideae in Australia
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:30'
+  room: Morelia (R104)
+  key: saphira bloom-quinn|the epiphytic moss subfamily macromitrioideae in australia
+- speaker: Steven Cooper
+  title: William (Bill) Humphreys - A lifetime of discovery
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:45'
+  room: Morelia (R104)
+  key: steven cooper|william (bill) humphreys - a lifetime of discovery
+- speaker: Kelton Cheung
+  title: NSW Plant Tree of Life (NSWPToL) - A framework in advancing biodiversity knowledge, research and conservation
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:00'
+  room: Morelia (R104)
+  key: kelton cheung|nsw plant tree of life (nswptol) - a framework in advancing biodiversity knowledge, research and conservation
+- speaker: Daniel Huston
+  title: A fossil free-living nematode and mite from McGraths Flat, a Miocene Konservat-Lagerstätte in New South Wales, Australia
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:15'
+  room: Morelia (R104)
+  key: daniel huston|a fossil free-living nematode and mite from mcgraths flat, a miocene konservat-lagerstätte in new south wales, australia
+- speaker: Bruno Buzatto
+  title: A molecular phylogeny of Australian burrowing scorpions and their continental radiations
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:30'
+  room: Morelia (R104)
+  key: bruno buzatto|a molecular phylogeny of australian burrowing scorpions and their continental radiations
+- speaker: Elena Kupriyanova
+  title: 'A paradox of Ficopomatus: a common but poorly known group of notorious estuarine biofoulers and bioinvaders'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:45'
+  room: Morelia (R104)
+  key: 'elena kupriyanova|a paradox of ficopomatus: a common but poorly known group of notorious estuarine biofoulers and bioinvaders'
+- speaker: Manisha Koneru
+  title: 'Gloss as a Startling Visual Effect: A Study with Australian Magpies and Robotic Beetles'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:15'
+  room: Amenia (R102)
+  key: 'manisha koneru|gloss as a startling visual effect: a study with australian magpies and robotic beetles'
+- speaker: Kimberley Wong
+  title: 'Differences at every scale: Intraspecific variation in cognition in the green-head ant, Rhytidoponera metallica'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:30'
+  room: Amenia (R102)
+  key: 'kimberley wong|differences at every scale: intraspecific variation in cognition in the green-head ant, rhytidoponera metallica'
+- speaker: Kieran Baughan
+  title: 'Locomotor diversity amongst marsupial gliders: implications for evolution, ecology and conservation'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '15:45'
+  room: Amenia (R102)
+  key: 'kieran baughan|locomotor diversity amongst marsupial gliders: implications for evolution, ecology and conservation'
+- speaker: Martin Whiting
+  title: Dynamic visual signal evolution in Asian toad-headed agamas and its influence on brain size
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:00'
+  room: Amenia (R102)
+  key: martin whiting|dynamic visual signal evolution in asian toad-headed agamas and its influence on brain size
+- speaker: Caitlin Creak
+  title: 'In a hole in the ground there lived a hobbit: Microhabitat association and burrow architecture in natural populations of Sydney funnel-web spiders'
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:15'
+  room: Amenia (R102)
+  key: 'caitlin creak|in a hole in the ground there lived a hobbit: microhabitat association and burrow architecture in natural populations of sydney funnel-web spiders'
+- speaker: Michael Kasumovic
+  title: Using a lizard videogame to explore personality in humans
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:30'
+  room: Amenia (R102)
+  key: michael kasumovic|using a lizard videogame to explore personality in humans

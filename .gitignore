@@ -16,3 +16,4 @@ ehthumbs.db
 docs/2026/*.xlsx
 *PROGRAM*.xlsx
 CLAUDE.md
+__pycache__/

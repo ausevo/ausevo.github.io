@@ -6,7 +6,7 @@ conference: Evolution in the Gong 2026
 year: 2026
 timezone: Australia/Sydney
 pdf: /docs/2026/Evolution_in_the_Gong_2026_Programme.pdf
-updated: '2026-12-01'
+updated: '2026-12-02'
 source: Google Sheets – PUBLIC tab
 days:
 - date: '2026-12-01'
@@ -761,12 +761,6 @@ days:
         title: Invasive lantana in Australia comprises multiple taxa and hybrids
         end: "14:30"
         id: 20261203-r2-1415
-      - kind: talk
-        start: "14:30"
-        speaker: Stephen Zozaya
-        title: Underestimating admixture is easy
-        end: "14:45"
-        id: 20261203-r2-1430
     - room: Amenia (R102)
       rid: r3
       topic: Sexual selection
@@ -976,36 +970,29 @@ days:
       items:
       - kind: talk
         start: "11:05"
-        speaker: Dineth Pathirana
-        title: Oviparity, viviparity, and transitional pregnancy in the lizard Saiphos equalis
+        speaker: Lizz Peni-Pearson
+        title: Single-cell analysis of the placenta of a live bearing lizard, <em>Pseudemoia entrecasteauxii</em>
         student: true
         end: "11:20"
         id: 20261204-r1-1105
       - kind: talk
         start: "11:20"
-        speaker: Lizz Peni-Pearson
-        title: Single-cell analysis of the placenta of a live bearing lizard, <em>Pseudemoia entrecasteauxii</em>
-        student: true
+        speaker: Camilla Whittington
+        title: Evolution of male pregnancy
         end: "11:35"
         id: 20261204-r1-1120
       - kind: talk
         start: "11:35"
-        speaker: Camilla Whittington
-        title: Evolution of male pregnancy
+        speaker: Claudia Crowther
+        title: Paying the Ultimate Price
         end: "11:50"
         id: 20261204-r1-1135
       - kind: talk
         start: "11:50"
-        speaker: Claudia Crowther
-        title: Paying the Ultimate Price
-        end: "12:05"
-        id: 20261204-r1-1150
-      - kind: talk
-        start: "12:05"
         speaker: Lisa Schwanz
         title: Genetic and environmental influences on sex determination
-        end: "12:20"
-        id: 20261204-r1-1205
+        end: "12:05"
+        id: 20261204-r1-1150
     - room: Morelia (R104)
       rid: r2
       topic: Conservation genomics
@@ -1384,3 +1371,54 @@ days:
     end: "19:00"
     open_end: true
     id: 20261204-x-1800
+changes:
+  since: '2026-12-02'
+  items:
+  - type: cancelled
+    speaker: Stephen Zozaya
+    title: Underestimating admixture is easy
+    date: '2026-12-03'
+    day: Thu 3
+    start: '14:30'
+    room: Morelia (R104)
+    key: stephen zozaya|underestimating admixture is easy
+  - type: cancelled
+    speaker: Dineth Pathirana
+    title: Oviparity, viviparity, and transitional pregnancy in the lizard Saiphos equalis
+    date: '2026-12-04'
+    day: Fri 4
+    start: '11:05'
+    room: Menura (R107)
+    key: dineth pathirana|oviparity, viviparity, and transitional pregnancy in the lizard saiphos equalis
+  - type: moved
+    speaker: Lizz Peni-Pearson
+    title: Single-cell analysis of the placenta of a live bearing lizard, Pseudemoia entrecasteauxii
+    date: '2026-12-04'
+    day: Fri 4
+    start: "11:05"
+    room: Menura (R107)
+    from: Fri 4 11:20, Menura (R107)
+  - type: moved
+    speaker: Camilla Whittington
+    title: Evolution of male pregnancy
+    date: '2026-12-04'
+    day: Fri 4
+    start: "11:20"
+    room: Menura (R107)
+    from: Fri 4 11:35, Menura (R107)
+  - type: moved
+    speaker: Claudia Crowther
+    title: Paying the Ultimate Price
+    date: '2026-12-04'
+    day: Fri 4
+    start: "11:35"
+    room: Menura (R107)
+    from: Fri 4 11:50, Menura (R107)
+  - type: moved
+    speaker: Lisa Schwanz
+    title: Genetic and environmental influences on sex determination
+    date: '2026-12-04'
+    day: Fri 4
+    start: "11:50"
+    room: Menura (R107)
+    from: Fri 4 12:05, Menura (R107)

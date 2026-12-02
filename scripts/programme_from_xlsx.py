@@ -43,7 +43,13 @@ try:
 except ImportError:  # pragma: no cover
     pass
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schedule_changes  # noqa: E402
+
 REPO = Path(__file__).resolve().parent.parent
+BASELINE = REPO / "_data" / "schedule_baseline.yml"
+LF = chr(10)
+BASELINE_HEADER = "# Snapshot of the talks at the start of the day; see scripts/schedule_changes.py" + LF
 OVERRIDES = Path(__file__).resolve().parent / "programme_overrides.yml"
 
 STUDENT_FILL = "FFFFD481"
@@ -528,6 +534,34 @@ def fetch_from_sheets(url):
     return tmp.name, modified_str
 
 
+def track_changes(out, data, days):
+    """Compare the new programme with the snapshot taken at the start of today
+    (Sydney time). Returns the 'changes' block for the data file, or None when
+    today isn't a conference day."""
+    try:
+        from zoneinfo import ZoneInfo
+        today = dt.datetime.now(ZoneInfo(data["timezone"])).date().isoformat()
+    except Exception:  # pragma: no cover - no tz database
+        today = dt.date.today().isoformat()
+    if today not in {d["date"] for d in days}:
+        return None
+    base = yaml.safe_load(BASELINE.read_text(encoding="utf-8")) if BASELINE.exists() else None
+    if not base or base.get("date") != today:
+        # First run of the day: the programme as last published is the baseline.
+        prev = yaml.safe_load(out.read_text(encoding="utf-8")) if out.exists() else None
+        snap = schedule_changes.snapshot((prev or {}).get("days") or days)
+        base = {"date": today, "talks": list(snap.values())}
+        for t, key in zip(base["talks"], snap):
+            t["key"] = key
+        BASELINE.write_text(BASELINE_HEADER
+                            + yaml.safe_dump(base, allow_unicode=True, sort_keys=False, width=1000),
+                            encoding="utf-8", newline=LF)
+    baseline = {t["key"]: t for t in base["talks"]}
+    items = schedule_changes.diff(baseline, schedule_changes.snapshot(days))
+    print(f"{len(items)} schedule change(s) since the start of {today}")
+    return {"since": today, "items": items}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("xlsx", nargs="?", help="programme spreadsheet (.xlsx) or URL; "
@@ -573,6 +607,7 @@ def main():
         }
 
         out = Path(args.out) if args.out else REPO / "_data" / f"programme_{year}.yml"
+        data["changes"] = track_changes(out, data, days)
         header = ("# GENERATED FILE - do not edit by hand.\n"
                   "# Source: programme_overrides.yml → source_url (Google Sheets) or pass a local .xlsx path.\n"
                   "# Run:    python scripts/programme_from_xlsx.py\n\n")
