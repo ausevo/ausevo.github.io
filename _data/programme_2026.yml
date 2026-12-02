@@ -338,7 +338,7 @@ days:
       - kind: talk
         start: "14:30"
         speaker: Hayley Cameron
-        title: Re-evaluating the evidence for transgenerational plasticity
+        title: CANCELLED
         end: "14:45"
         id: 20261202-r3-1430
       - kind: talk
@@ -1360,6 +1360,12 @@ days:
         title: Using a lizard videogame to explore personality in humans
         end: "16:45"
         id: 20261204-r3-1630
+      - kind: talk
+        start: "16:45"
+        speaker: Hayley Cameron
+        title: Re-evaluating the evidence for transgenerational plasticity
+        end: "17:00"
+        id: 20261204-r3-1645
   - type: admin
     title: Closing and prizes
     start: "17:00"
@@ -1422,3 +1428,18 @@ changes:
     start: "11:50"
     room: Menura (R107)
     from: Fri 4 12:05, Menura (R107)
+  - type: moved
+    speaker: Hayley Cameron
+    title: Re-evaluating the evidence for transgenerational plasticity
+    date: '2026-12-04'
+    day: Fri 4
+    start: "16:45"
+    room: Amenia (R102)
+    from: Wed 2 14:30, Amenia (R102)
+  - type: added
+    speaker: Hayley Cameron
+    title: CANCELLED
+    date: '2026-12-02'
+    day: Wed 2
+    start: "14:30"
+    room: Amenia (R102)
