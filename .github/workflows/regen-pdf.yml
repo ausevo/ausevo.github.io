@@ -23,16 +23,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Chromium
-        run: sudo apt-get install -y chromium-browser
-
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
       - name: Regenerate PDF
-        run: python scripts/programme_to_pdf.py
-        env:
-          CHROME: /usr/bin/chromium-browser
+        run: CHROME=$(which google-chrome) python scripts/programme_to_pdf.py
 
       - name: Commit and push
         run: |
