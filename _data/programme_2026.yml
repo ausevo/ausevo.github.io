@@ -6,7 +6,7 @@ conference: Evolution in the Gong 2026
 year: 2026
 timezone: Australia/Sydney
 pdf: /docs/2026/Evolution_in_the_Gong_2026_Programme.pdf
-updated: '2026-12-02'
+updated: '2026-12-03'
 source: Google Sheets – PUBLIC tab
 days:
 - date: '2026-12-01'
@@ -1282,7 +1282,7 @@ days:
       - kind: talk
         start: "15:30"
         speaker: Saphira Bloom-Quinn
-        title: The epiphytic moss subfamily Macromitrioideae in Australia
+        title: 'Untangling the Macromitrioideae: An integrative systematic revision of a diverse Southern Hemisphere moss group'
         student: true
         end: "15:45"
         id: 20261204-r2-1530
@@ -1378,68 +1378,20 @@ days:
     open_end: true
     id: 20261204-x-1800
 changes:
-  since: '2026-12-02'
+  since: '2026-12-03'
   items:
   - type: cancelled
-    speaker: Stephen Zozaya
-    title: Underestimating admixture is easy
-    date: '2026-12-03'
-    day: Thu 3
-    start: '14:30'
+    speaker: Saphira Bloom-Quinn
+    title: The epiphytic moss subfamily Macromitrioideae in Australia
+    date: '2026-12-04'
+    day: Fri 4
+    start: '15:30'
     room: Morelia (R104)
-    key: stephen zozaya|underestimating admixture is easy
-  - type: cancelled
-    speaker: Dineth Pathirana
-    title: Oviparity, viviparity, and transitional pregnancy in the lizard Saiphos equalis
-    date: '2026-12-04'
-    day: Fri 4
-    start: '11:05'
-    room: Menura (R107)
-    key: dineth pathirana|oviparity, viviparity, and transitional pregnancy in the lizard saiphos equalis
-  - type: moved
-    speaker: Lizz Peni-Pearson
-    title: Single-cell analysis of the placenta of a live bearing lizard, Pseudemoia entrecasteauxii
-    date: '2026-12-04'
-    day: Fri 4
-    start: "11:05"
-    room: Menura (R107)
-    from: Fri 4 11:20, Menura (R107)
-  - type: moved
-    speaker: Camilla Whittington
-    title: Evolution of male pregnancy
-    date: '2026-12-04'
-    day: Fri 4
-    start: "11:20"
-    room: Menura (R107)
-    from: Fri 4 11:35, Menura (R107)
-  - type: moved
-    speaker: Claudia Crowther
-    title: Paying the Ultimate Price
-    date: '2026-12-04'
-    day: Fri 4
-    start: "11:35"
-    room: Menura (R107)
-    from: Fri 4 11:50, Menura (R107)
-  - type: moved
-    speaker: Lisa Schwanz
-    title: Genetic and environmental influences on sex determination
-    date: '2026-12-04'
-    day: Fri 4
-    start: "11:50"
-    room: Menura (R107)
-    from: Fri 4 12:05, Menura (R107)
-  - type: moved
-    speaker: Hayley Cameron
-    title: Re-evaluating the evidence for transgenerational plasticity
-    date: '2026-12-04'
-    day: Fri 4
-    start: "16:45"
-    room: Amenia (R102)
-    from: Wed 2 14:30, Amenia (R102)
+    key: saphira bloom-quinn|the epiphytic moss subfamily macromitrioideae in australia
   - type: added
-    speaker: Hayley Cameron
-    title: CANCELLED
-    date: '2026-12-02'
-    day: Wed 2
-    start: "14:30"
-    room: Amenia (R102)
+    speaker: Saphira Bloom-Quinn
+    title: 'Untangling the Macromitrioideae: An integrative systematic revision of a diverse Southern Hemisphere moss group'
+    date: '2026-12-04'
+    day: Fri 4
+    start: "15:30"
+    room: Morelia (R104)
