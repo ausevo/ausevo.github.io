@@ -1,5 +1,5 @@
 # Snapshot of the talks at the start of the day; see scripts/schedule_changes.py
-date: '2026-12-02'
+date: '2026-12-03'
 talks:
 - speaker: Prof Phil Byrne
   title: 'The evolution of polyandry: causes and consequences'
@@ -268,12 +268,12 @@ talks:
   room: Amenia (R102)
   key: andre nogueira alves|why won't it fix? the mystery of the cyp6g1 polymorphism
 - speaker: Hayley Cameron
-  title: Re-evaluating the evidence for transgenerational plasticity
+  title: CANCELLED
   date: '2026-12-02'
   day: Wed 2
   start: '14:30'
   room: Amenia (R102)
-  key: hayley cameron|re-evaluating the evidence for transgenerational plasticity
+  key: hayley cameron|cancelled
 - speaker: Matthew Piper
   title: The way nutrition shapes Drosophila life histories
   date: '2026-12-02'
@@ -624,13 +624,6 @@ talks:
   start: '14:15'
   room: Morelia (R104)
   key: patricia lu-irving|invasive lantana in australia comprises multiple taxa and hybrids
-- speaker: Stephen Zozaya
-  title: Underestimating admixture is easy
-  date: '2026-12-03'
-  day: Thu 3
-  start: '14:30'
-  room: Morelia (R104)
-  key: stephen zozaya|underestimating admixture is easy
 - speaker: Incheol Shin
   title: Is bigger better? The evolution and function of exaggerated weapons in bulb mites
   date: '2026-12-03'
@@ -694,39 +687,32 @@ talks:
   start: '10:20'
   room: 'Building 67: Menura (R107)'
   key: dr carmen da silva|nest microclimates drive evolution of heat tolerance in australian native bees
-- speaker: Dineth Pathirana
-  title: Oviparity, viviparity, and transitional pregnancy in the lizard Saiphos equalis
-  date: '2026-12-04'
-  day: Fri 4
-  start: '11:05'
-  room: Menura (R107)
-  key: dineth pathirana|oviparity, viviparity, and transitional pregnancy in the lizard saiphos equalis
 - speaker: Lizz Peni-Pearson
   title: Single-cell analysis of the placenta of a live bearing lizard, Pseudemoia entrecasteauxii
   date: '2026-12-04'
   day: Fri 4
-  start: '11:20'
+  start: '11:05'
   room: Menura (R107)
   key: lizz peni-pearson|single-cell analysis of the placenta of a live bearing lizard, pseudemoia entrecasteauxii
 - speaker: Camilla Whittington
   title: Evolution of male pregnancy
   date: '2026-12-04'
   day: Fri 4
-  start: '11:35'
+  start: '11:20'
   room: Menura (R107)
   key: camilla whittington|evolution of male pregnancy
 - speaker: Claudia Crowther
   title: Paying the Ultimate Price
   date: '2026-12-04'
   day: Fri 4
-  start: '11:50'
+  start: '11:35'
   room: Menura (R107)
   key: claudia crowther|paying the ultimate price
 - speaker: Lisa Schwanz
   title: Genetic and environmental influences on sex determination
   date: '2026-12-04'
   day: Fri 4
-  start: '12:05'
+  start: '11:50'
   room: Menura (R107)
   key: lisa schwanz|genetic and environmental influences on sex determination
 - speaker: Putter Tiatragul
@@ -1058,3 +1044,10 @@ talks:
   start: '16:30'
   room: Amenia (R102)
   key: michael kasumovic|using a lizard videogame to explore personality in humans
+- speaker: Hayley Cameron
+  title: Re-evaluating the evidence for transgenerational plasticity
+  date: '2026-12-04'
+  day: Fri 4
+  start: '16:45'
+  room: Amenia (R102)
+  key: hayley cameron|re-evaluating the evidence for transgenerational plasticity
