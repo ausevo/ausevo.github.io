@@ -6,7 +6,7 @@ conference: Evolution in the Gong 2026
 year: 2026
 timezone: Australia/Sydney
 pdf: /docs/2026/Evolution_in_the_Gong_2026_Programme.pdf
-updated: '2026-12-03'
+updated: '2026-12-04'
 source: Google Sheets – PUBLIC tab
 days:
 - date: '2026-12-01'
@@ -1264,7 +1264,7 @@ days:
       - kind: talk
         start: "16:45"
         speaker: Trevor Wilson
-        title: Floral evolution and morphological losses in Australia's endemic mints (Lamiaceae) Lamiaceae systematics flower
+        title: 'Gaining leverage: dating the emergence of key innovations for Australian mints (Lamiaceae; Prostantheroideae)'
         end: "17:00"
         id: 20261204-r1-1645
     - room: Morelia (R104)
@@ -1378,20 +1378,20 @@ days:
     open_end: true
     id: 20261204-x-1800
 changes:
-  since: '2026-12-03'
+  since: '2026-12-04'
   items:
   - type: cancelled
-    speaker: Saphira Bloom-Quinn
-    title: The epiphytic moss subfamily Macromitrioideae in Australia
+    speaker: Trevor Wilson
+    title: Floral evolution and morphological losses in Australia's endemic mints (Lamiaceae) Lamiaceae systematics flower
     date: '2026-12-04'
     day: Fri 4
-    start: '15:30'
-    room: Morelia (R104)
-    key: saphira bloom-quinn|the epiphytic moss subfamily macromitrioideae in australia
+    start: '16:45'
+    room: Menura (R107)
+    key: trevor wilson|floral evolution and morphological losses in australia's endemic mints (lamiaceae) lamiaceae systematics flower
   - type: added
-    speaker: Saphira Bloom-Quinn
-    title: 'Untangling the Macromitrioideae: An integrative systematic revision of a diverse Southern Hemisphere moss group'
+    speaker: Trevor Wilson
+    title: 'Gaining leverage: dating the emergence of key innovations for Australian mints (Lamiaceae; Prostantheroideae)'
     date: '2026-12-04'
     day: Fri 4
-    start: "15:30"
-    room: Morelia (R104)
+    start: "16:45"
+    room: Menura (R107)
